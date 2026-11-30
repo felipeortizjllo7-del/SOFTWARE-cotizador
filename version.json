@@ -1,6 +1,6 @@
 {
-  "version": "25.77",
+  "version": "25.78",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Liquidacion: el clasificador de tipo de venta ahora cuenta tambien los tours cargados como gasto (guia / actividades / compartido). Asi una orden hotel+traslado+tour clasifica como Paquete completo (18%) y no como Hotel+traslado (12%), corrigiendo la rentabilidad que no correspondia al tipo de venta. Ademas, 6 salidas fijas cobradas por gerencia quedaron excluidas del bono de las asesoras (sincronizado por la nube).",
-  "sha256": "52e043166f24ff502721e939f792f53b45529df1fba9151f26934edc0bc18cb8"
+  "notas": "Cotizador: en destinos con tarifa 2027 (ej. Bogota) la lista de tours/actividades aparecia CORTADA (solo 3-4 tours). Causa: un tour con precio 0 para cierto tamano de grupo (ej. 19 pax en tours semiprivados) hacia reventar el calculo de precio (NoneType * int) y cortaba el render de la lista. Fix: precio_terrestre_usd ya no revienta con precio 0/None (devuelve 0), y el render de servicios esta protegido para que NINGUN servicio pueda cortar la lista. Mismo arreglo en la web.",
+  "sha256": "06be242f224bd1debb43a7d36cdb878dddfccbc8c2c539ced92ed96e1341ed5a"
 }
