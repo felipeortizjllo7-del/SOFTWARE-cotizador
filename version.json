@@ -1,6 +1,6 @@
 {
-  "version": "25.79",
+  "version": "25.80",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Tours que salian en USD 0: los tours 'compartido/semiprivado' que solo traian tarifa para 1-4 pasajeros mostraban 0 para grupos mas grandes. Fix: el calculo usa ahora el precio de la columna de pax mas cercana que SI tiene valor (nunca 0 si hay alguna tarifa), y se ORGANIZO el tarifario rellenando esos huecos en 2026 y 2027 (0 huecos, 0 precios absurdos). Mismo arreglo en la web.",
-  "sha256": "a6f3bfa3d09297d864434e166c34fc71b717972185947d35f03bb75b8518c665"
+  "notas": "Modulo Comercial: nuevo CRM de CUENTAS (boton 'Cuentas CRM'). Cada cuenta/agencia guarda el HISTORIAL de gestiones con fecha de la gestion y fecha de la PROXIMA gestion; la lista resalta vencidas/para hoy, tiene filtros (responsable, estado, ver vencidas/semana) y ficha con contactos. Compartido Felipe<->Carlos por la nube. Cada gestion cuenta como seguimiento semanal del responsable: meta 10/semana de Carlos Ortiz para su comision. Importadas 52 cuentas del Excel de reuniones. El sync del CRM queda apagado (candado) hasta actualizar el Apps Script del webhook con el tipo 'cuenta'.",
+  "sha256": "97470036011169f17dd5586690abaf8df026c5e56c1bc647e69b67179caf66ff"
 }
