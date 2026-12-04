@@ -1,6 +1,6 @@
 {
-  "version": "25.85",
+  "version": "25.86",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Boton 'Gestionado' en las cuentas vencidas (rojas) del CRM: al pulsarlo se fija la proxima gestion y la cuenta deja de estar en rojo. Registra una gestion rapida de seguimiento.",
-  "sha256": "f6214a75f47adb01f272ea8eacde47f74d134b7fad29c8e855baf09222d6a8c4"
+  "notas": "CRM: la cuenta deja de estar en rojo al poner la proxima gestion; boton Eliminar gestion; historial de reciente a antigua; aviso 'Pendiente de aprobar gestion' en las cuentas.",
+  "sha256": "d56ed9f48472cf60215c5fc30dbeea1d1f68f7e6fa856cc3d5d05d328055f4d5"
 }
