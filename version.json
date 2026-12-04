@@ -1,6 +1,6 @@
 {
-  "version": "25.90",
+  "version": "25.91",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Seguimiento automatico de cotizaciones: se reparte AL AZAR entre las 3 asesoras, sale a los 3 dias DESDE el correo de la asesora, adjunta la cotizacion (PDF si esta local) y va con copia a cada asesora. Tras el primer envio queda a cargo manual de la asesora. (Requiere habilitar SMTP autenticado en Office365).",
-  "sha256": "3e37ab237909f8b245fd19339707434fa03db40ce416a279e0d3dca1dc148c16"
+  "notas": "Correo: el servidor SMTP correcto es GoDaddy (smtpout.secureserver.net), no Office365. Migracion automatica en todos los equipos. Con esto el envio de correos (seguimiento de cotizaciones, confirmaciones) ya puede funcionar.",
+  "sha256": "fb5290adff671a0b3aa79bd237307e58dcbbed5a97213cfdbeb2853bfa82edf3"
 }
