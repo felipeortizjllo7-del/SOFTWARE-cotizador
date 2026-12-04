@@ -1,6 +1,6 @@
 {
-  "version": "25.80",
+  "version": "25.81",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Modulo Comercial: nuevo CRM de CUENTAS (boton 'Cuentas CRM'). Cada cuenta/agencia guarda el HISTORIAL de gestiones con fecha de la gestion y fecha de la PROXIMA gestion; la lista resalta vencidas/para hoy, tiene filtros (responsable, estado, ver vencidas/semana) y ficha con contactos. Compartido Felipe<->Carlos por la nube. Cada gestion cuenta como seguimiento semanal del responsable: meta 10/semana de Carlos Ortiz para su comision. Importadas 52 cuentas del Excel de reuniones. El sync del CRM queda apagado (candado) hasta actualizar el Apps Script del webhook con el tipo 'cuenta'.",
-  "sha256": "97470036011169f17dd5586690abaf8df026c5e56c1bc647e69b67179caf66ff"
+  "notas": "El modulo Comercial ahora abre directo en el CRM de cuentas (seguimiento con proxima gestion, vencidas en rojo, indicador Carlos X/10). Boton 'Tareas y comisiones' para bonos/indicadores. Nuevo boton 'Crear como cliente' en la ficha: manda la cuenta nueva o Ganada a la base de Clientes para cotizar y reservar.",
+  "sha256": "7613e8e935ed9b6f457c96503eacc1675605c0e838196ac522923003b24049d3"
 }
