@@ -1,6 +1,6 @@
 {
-  "version": "25.88",
+  "version": "25.89",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "CRM: detecta clientes SIN MOVIMIENTO (+30 dias sin gestion) con KPI, vista 'Sin mover +30 dias', aviso al abrir el modulo y marca en la tarjeta. Boton 'Dar de baja' (estado No interesado, con motivo) que oculta al cliente del listado + vista 'Dados de baja' y boton Reactivar.",
-  "sha256": "bde12fcd59cfcc62fb4226fab44cf1b0bdcb338141ceb5be72d08e17127fc197"
+  "notas": "Comision: ademas de 40 aprobadas al mes, ahora exige PISO SEMANAL de 10 gestiones por semana (1 por empresa/semana). El reporte muestra cada semana del mes con OK/X; las semanas en curso no reprueban.",
+  "sha256": "22cc92fceeb8874a23b7744818229336bcd866d1427e13d412902e89a21871e8"
 }
