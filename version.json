@@ -1,6 +1,6 @@
 {
-  "version": "25.89",
+  "version": "25.90",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Comision: ademas de 40 aprobadas al mes, ahora exige PISO SEMANAL de 10 gestiones por semana (1 por empresa/semana). El reporte muestra cada semana del mes con OK/X; las semanas en curso no reprueban.",
-  "sha256": "22cc92fceeb8874a23b7744818229336bcd866d1427e13d412902e89a21871e8"
+  "notas": "Seguimiento automatico de cotizaciones: se reparte AL AZAR entre las 3 asesoras, sale a los 3 dias DESDE el correo de la asesora, adjunta la cotizacion (PDF si esta local) y va con copia a cada asesora. Tras el primer envio queda a cargo manual de la asesora. (Requiere habilitar SMTP autenticado en Office365).",
+  "sha256": "3e37ab237909f8b245fd19339707434fa03db40ce416a279e0d3dca1dc148c16"
 }
