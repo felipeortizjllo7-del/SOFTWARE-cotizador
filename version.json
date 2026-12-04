@@ -1,6 +1,6 @@
 {
-  "version": "25.91",
+  "version": "25.92",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Correo: el servidor SMTP correcto es GoDaddy (smtpout.secureserver.net), no Office365. Migracion automatica en todos los equipos. Con esto el envio de correos (seguimiento de cotizaciones, confirmaciones) ya puede funcionar.",
-  "sha256": "fb5290adff671a0b3aa79bd237307e58dcbbed5a97213cfdbeb2853bfa82edf3"
+  "notas": "Correo de seguimiento automatico: nuevo texto oficial firmado 'Equipo Comercial INNOBA DMC', con copia a las 3 asesoras para que continuen el seguimiento. Sale desde el correo de la asesora asignada a los 3 dias, con la cotizacion adjunta.",
+  "sha256": "ed1163d17c48c70fbe98c62988e13a3eacc10c24e0e1cd91ceb6e7233da69122"
 }
