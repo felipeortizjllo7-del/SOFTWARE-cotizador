@@ -1,6 +1,6 @@
 {
-  "version": "25.87",
+  "version": "25.88",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Meta semanal: una gestion por cliente por semana. Varias gestiones con el mismo cliente en la misma semana suman solo 1 a la meta (reporte y KPI). En la ficha, las aprobadas extra del mismo cliente/semana se marcan 'ya hay una esta semana'.",
-  "sha256": "6bae77e9264ca546d476dc5fbdb97b6c1ca21b935a1d3609c6f18ed7f9efa76e"
+  "notas": "CRM: detecta clientes SIN MOVIMIENTO (+30 dias sin gestion) con KPI, vista 'Sin mover +30 dias', aviso al abrir el modulo y marca en la tarjeta. Boton 'Dar de baja' (estado No interesado, con motivo) que oculta al cliente del listado + vista 'Dados de baja' y boton Reactivar.",
+  "sha256": "bde12fcd59cfcc62fb4226fab44cf1b0bdcb338141ceb5be72d08e17127fc197"
 }
