@@ -1,6 +1,6 @@
 {
-  "version": "25.86",
+  "version": "25.87",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "CRM: la cuenta deja de estar en rojo al poner la proxima gestion; boton Eliminar gestion; historial de reciente a antigua; aviso 'Pendiente de aprobar gestion' en las cuentas.",
-  "sha256": "d56ed9f48472cf60215c5fc30dbeea1d1f68f7e6fa856cc3d5d05d328055f4d5"
+  "notas": "Meta semanal: una gestion por cliente por semana. Varias gestiones con el mismo cliente en la misma semana suman solo 1 a la meta (reporte y KPI). En la ficha, las aprobadas extra del mismo cliente/semana se marcan 'ya hay una esta semana'.",
+  "sha256": "6bae77e9264ca546d476dc5fbdb97b6c1ca21b935a1d3609c6f18ed7f9efa76e"
 }
