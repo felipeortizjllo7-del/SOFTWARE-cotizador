@@ -1,6 +1,6 @@
 {
-  "version": "25.93",
+  "version": "25.94",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Seguimiento automatico: la copia llega a las 3 asesoras INCLUIDA la que envia (en su bandeja, ademas de Enviados).",
-  "sha256": "425ff9551b7078e046490c0d9f102d6ef8e97e8dee240bda2d0388ce17756029"
+  "notas": "Sincronizacion: cada cotizacion recibe asesora de seguimiento al azar automaticamente (nuevas y las que ya habian entrado sin asesora).",
+  "sha256": "36da074ba760766b4a962060925ec4d61993d6e337f94378a5fa42c6c1eccdbd"
 }
