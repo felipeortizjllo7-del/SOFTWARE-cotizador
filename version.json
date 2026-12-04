@@ -1,6 +1,6 @@
 {
-  "version": "25.84",
+  "version": "25.85",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "CRM ahora tiene TODOS los botones del modulo comercial (Nueva tarea, Indicadores, Contactos, Clientes, Ranking, Asesores ag., Bonos, Comision, Reporte, Tareas, Sincronizar). Nuevo panel de COMISION dentro del CRM con los 4 parametros: convertibilidad de la compania >=5% del mes, 40 gestiones aprobadas por Felipe en el mes, ventas NO-concierto del equipo >= PE + 5000 USD, e INNOBA sin perdida en el mes (Felipe lo confirma con un check). Solo si se cumplen los 4 se puede comisionar.",
-  "sha256": "3c4bbfb5b8c0166fa118a82826a702aff6364e84343cae4d6d9ad814a14d9ed1"
+  "notas": "Boton 'Gestionado' en las cuentas vencidas (rojas) del CRM: al pulsarlo se fija la proxima gestion y la cuenta deja de estar en rojo. Registra una gestion rapida de seguimiento.",
+  "sha256": "f6214a75f47adb01f272ea8eacde47f74d134b7fad29c8e855baf09222d6a8c4"
 }
