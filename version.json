@@ -1,6 +1,6 @@
 {
-  "version": "25.81",
+  "version": "25.82",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "El modulo Comercial ahora abre directo en el CRM de cuentas (seguimiento con proxima gestion, vencidas en rojo, indicador Carlos X/10). Boton 'Tareas y comisiones' para bonos/indicadores. Nuevo boton 'Crear como cliente' en la ficha: manda la cuenta nueva o Ganada a la base de Clientes para cotizar y reservar.",
-  "sha256": "7613e8e935ed9b6f457c96503eacc1675605c0e838196ac522923003b24049d3"
+  "notas": "CRM: contactos en cajones separados (Nombre/Correo/Telefono/Cargo) faciles de diligenciar. Evidencia OBLIGATORIA en cada gestion de Carlos (captura/correo/acta/PDF): sin evidencia la gestion NO cuenta para las 10 semanales ni para la comision. Felipe puede marcar 'Rechazada' las gestiones falsas (dejan de contar); boton 'Ver evidencia'. La evidencia se sincroniza entre equipos (miniatura) para poder revisarla.",
+  "sha256": "57f6b3917c02613a46d1488431b39c514457f7446aaf13da4e2b4ecd74c2aa78"
 }
