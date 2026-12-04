@@ -1,6 +1,6 @@
 {
-  "version": "25.83",
+  "version": "25.84",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Gestiones con APROBACION explicita de Felipe: cada gestion aparece 'Pendiente de aprobacion' (amarillo) con botones Aprobar/Rechazar. Aprobada = verde y cuenta para comision; No aprobada = gris y no cuenta. Solo cuentan las APROBADAS para las 10 de la semana. El historial se ordena por proxima gestion (vencidas/mas cercanas primero). Los botones de aprobar/rechazar solo aparecen para Felipe.",
-  "sha256": "d3c6652cf3eecc7f2e8606acc11e766b8cd04861f414060fd6e3a81a0c883a5c"
+  "notas": "CRM ahora tiene TODOS los botones del modulo comercial (Nueva tarea, Indicadores, Contactos, Clientes, Ranking, Asesores ag., Bonos, Comision, Reporte, Tareas, Sincronizar). Nuevo panel de COMISION dentro del CRM con los 4 parametros: convertibilidad de la compania >=5% del mes, 40 gestiones aprobadas por Felipe en el mes, ventas NO-concierto del equipo >= PE + 5000 USD, e INNOBA sin perdida en el mes (Felipe lo confirma con un check). Solo si se cumplen los 4 se puede comisionar.",
+  "sha256": "3c4bbfb5b8c0166fa118a82826a702aff6364e84343cae4d6d9ad814a14d9ed1"
 }
