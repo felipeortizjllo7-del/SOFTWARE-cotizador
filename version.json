@@ -1,6 +1,6 @@
 {
-  "version": "25.82",
+  "version": "25.83",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "CRM: contactos en cajones separados (Nombre/Correo/Telefono/Cargo) faciles de diligenciar. Evidencia OBLIGATORIA en cada gestion de Carlos (captura/correo/acta/PDF): sin evidencia la gestion NO cuenta para las 10 semanales ni para la comision. Felipe puede marcar 'Rechazada' las gestiones falsas (dejan de contar); boton 'Ver evidencia'. La evidencia se sincroniza entre equipos (miniatura) para poder revisarla.",
-  "sha256": "57f6b3917c02613a46d1488431b39c514457f7446aaf13da4e2b4ecd74c2aa78"
+  "notas": "Gestiones con APROBACION explicita de Felipe: cada gestion aparece 'Pendiente de aprobacion' (amarillo) con botones Aprobar/Rechazar. Aprobada = verde y cuenta para comision; No aprobada = gris y no cuenta. Solo cuentan las APROBADAS para las 10 de la semana. El historial se ordena por proxima gestion (vencidas/mas cercanas primero). Los botones de aprobar/rechazar solo aparecen para Felipe.",
+  "sha256": "d3c6652cf3eecc7f2e8606acc11e766b8cd04861f414060fd6e3a81a0c883a5c"
 }
