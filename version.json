@@ -1,6 +1,6 @@
 {
-  "version": "25.92",
+  "version": "25.93",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Correo de seguimiento automatico: nuevo texto oficial firmado 'Equipo Comercial INNOBA DMC', con copia a las 3 asesoras para que continuen el seguimiento. Sale desde el correo de la asesora asignada a los 3 dias, con la cotizacion adjunta.",
-  "sha256": "ed1163d17c48c70fbe98c62988e13a3eacc10c24e0e1cd91ceb6e7233da69122"
+  "notas": "Seguimiento automatico: la copia llega a las 3 asesoras INCLUIDA la que envia (en su bandeja, ademas de Enviados).",
+  "sha256": "425ff9551b7078e046490c0d9f102d6ef8e97e8dee240bda2d0388ce17756029"
 }
