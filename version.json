@@ -1,6 +1,6 @@
 {
-  "version": "26.2",
+  "version": "26.3",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Boton paso anterior en el resumen y traslados siempre privados en el PDF",
-  "sha256": "35c353fbb1765a68f3711ebc4352c71aa5c56e2adaf4b39f9f67e332492f5bc3"
+  "notas": "PDF: tours sin etiqueta salen como privados",
+  "sha256": "5ee147205adaaaeb8f0b51eb3cc1ace4b4d225d17c68b149080100bcd6a0c57c"
 }
