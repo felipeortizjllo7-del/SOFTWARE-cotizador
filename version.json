@@ -1,6 +1,6 @@
 {
-  "version": "26.0",
+  "version": "26.1",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Nuevo diseño de cotización en PDF (.exe y HTML), con tiquetes aéreos y logo de agencia en el HTML",
-  "sha256": "ceffa907ead0c262105b81262c2877c71a8de15df9799a7e2db28f1f9ef115e2"
+  "notas": "Propuestas MICE con diseno nuevo y cotizador web en 5 pasos",
+  "sha256": "563a338a41f7cf7a71b257cf74cb1b7fb9c687f04555ec65c2d6c464977659d7"
 }
