@@ -1,6 +1,6 @@
 {
-  "version": "27.0",
+  "version": "27.1",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Rediseño visual del sistema",
-  "sha256": "0703a75a699f16cddfdb4b4e7bb4a147edb74ee6ee756433e74dbf11e909b46a"
+  "notas": "Nuevo diseño de todos los módulos (cotizador, historial, reservas y vouchers, comercial, MICE, conciertos, clientes), sistema más rápido y niños 2-9 años al 50% en tours privados o sin etiqueta",
+  "sha256": "25752cccbf69076ba91ae63ffa3d44640cf9d1a59b2ef78e10214dc870cd07ec"
 }
