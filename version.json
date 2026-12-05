@@ -1,6 +1,6 @@
 {
-  "version": "25.95",
+  "version": "26.0",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Seguimiento: no se envia a correos internos de INNOBA (@innobadmc.com); el seguimiento de cliente va solo a correos externos.",
-  "sha256": "485cd9aab9682de4320ea41db42494a1775f50380f4c3d80ff6f3e21bfaf5abd"
+  "notas": "Nuevo diseño de cotización en PDF (.exe y HTML), con tiquetes aéreos y logo de agencia en el HTML",
+  "sha256": "ceffa907ead0c262105b81262c2877c71a8de15df9799a7e2db28f1f9ef115e2"
 }
