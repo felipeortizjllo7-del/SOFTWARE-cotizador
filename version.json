@@ -1,6 +1,6 @@
 {
-  "version": "26.1",
+  "version": "26.2",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Propuestas MICE con diseno nuevo y cotizador web en 5 pasos",
-  "sha256": "563a338a41f7cf7a71b257cf74cb1b7fb9c687f04555ec65c2d6c464977659d7"
+  "notas": "Boton paso anterior en el resumen y traslados siempre privados en el PDF",
+  "sha256": "35c353fbb1765a68f3711ebc4352c71aa5c56e2adaf4b39f9f67e332492f5bc3"
 }
