@@ -1,6 +1,6 @@
 {
-  "version": "27.1",
+  "version": "27.2",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Nuevo diseño de todos los módulos (cotizador, historial, reservas y vouchers, comercial, MICE, conciertos, clientes), sistema más rápido y niños 2-9 años al 50% en tours privados o sin etiqueta",
-  "sha256": "25752cccbf69076ba91ae63ffa3d44640cf9d1a59b2ef78e10214dc870cd07ec"
+  "notas": "Sistema más rápido: Conciertos abre 3 veces más rápido, Cotización el doble, Clientes 6 veces más rápido (muestra 60 y botón Mostrar más); la configuración ya no se relee en cada clic",
+  "sha256": "cd7036163ea7b9e012e8b99ae6917fd88ae96b3f35d8f4f49ad10aff52deedbb"
 }
