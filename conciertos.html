@@ -235,7 +235,7 @@ details.vu[open] summary{margin-bottom:12px}
 .modal .b{padding:16px 20px 20px}
 #ctxt{white-space:pre-wrap;font-size:12.5px;line-height:1.55;max-height:64vh;overflow:auto;background:#F7F8FB;border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}
 @media(max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.px{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.rg{grid-template-columns:1fr}.as{position:static}.steps{grid-template-columns:1fr 1fr}.nl{display:none}.stp .s span{display:none}.stp .s.on span{display:inline}}
+@media(max-width:900px){.sb{flex-wrap:wrap}.sb .f.q{flex:1 1 100%;border-bottom:1px solid var(--line)}.sb .sep:first-of-type{display:none}.sb .f.c,.sb .f.m{flex:1}.grid{grid-template-columns:repeat(2,1fr)}.rg{grid-template-columns:1fr}.as{position:static}.steps{grid-template-columns:1fr 1fr}.nl{display:none}.stp .s span{display:none}.stp .s.on span{display:inline}}
 @media(max-width:640px){
  .in{padding:0 16px}
  .nav .in{height:60px}.lg{height:40px}.lg img{height:30px}.lv{height:36px}
@@ -657,7 +657,7 @@ window.addEventListener("hashchange",route);
 route();
 /* auto-actualizacion: si se publico una version nueva, recarga sola (al abrir, cada 2 min y al
    volver a la pestana). No recarga en medio de una reserva para no borrar lo que el cliente lleno. */
-const CBUILD="1796497375";
+const CBUILD="1796497523";
 async function _chkBuild(){try{
  if(S||W)return;
  const r=await fetch("conciertos_version.json?t="+Date.now(),{cache:"no-store"});
