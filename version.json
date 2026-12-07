@@ -1,6 +1,6 @@
 {
-  "version": "27.3",
+  "version": "27.4",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Itinerario día por día: solo el nombre de los tours y se acomodan arrastrando de un día a otro; el PDF sale con la descripción completa en ese orden",
-  "sha256": "ece999a9866749c570bafd5eceef3dcb81c8b6cd9e26baba4faea07bbb76dbc9"
+  "notas": "Boton Itinerario dia por dia resaltado en la barra de abajo. PDF de cotizacion: reintenta con Edge y Chrome y ya no cambia al formato anterior sin avisar (el .exe y el HTML preguntan). Registro de fallos en pdf_errores.log.",
+  "sha256": "26de3354015352cd561c51e559364fcd3535da52c2d3aae66135a47c22d372f5"
 }
