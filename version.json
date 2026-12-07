@@ -1,6 +1,6 @@
 {
-  "version": "27.2",
+  "version": "27.3",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Sistema más rápido: Conciertos abre 3 veces más rápido, Cotización el doble, Clientes 6 veces más rápido (muestra 60 y botón Mostrar más); la configuración ya no se relee en cada clic",
-  "sha256": "cd7036163ea7b9e012e8b99ae6917fd88ae96b3f35d8f4f49ad10aff52deedbb"
+  "notas": "Itinerario día por día: solo el nombre de los tours y se acomodan arrastrando de un día a otro; el PDF sale con la descripción completa en ese orden",
+  "sha256": "ece999a9866749c570bafd5eceef3dcb81c8b6cd9e26baba4faea07bbb76dbc9"
 }
