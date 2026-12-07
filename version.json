@@ -1,6 +1,6 @@
 {
-  "version": "27.5",
+  "version": "27.6",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Seguimiento automatico: un solo correo por cliente (antes uno por cada cotizacion), con el PDF de lo cotizado adjunto y un resumen en el texto; no repite si se le escribio hace menos de 10 dias; las marcas se comparten entre equipos. El boton manual de seguimiento tambien adjunta el PDF.",
-  "sha256": "ae5008cc3f74360a7caaf022b8fe35b73302a1adea7db30328a0a7ae92c8893d"
+  "notas": "Diseño unificado: todas las ventanas secundarias (fichas, diálogos, detalles) con el mismo estilo v27",
+  "sha256": "5e05649de6da7fe736e401345e6e6e24396fd56e0342f01fd7e7cfed6498ca4e"
 }
