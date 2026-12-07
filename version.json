@@ -1,6 +1,6 @@
 {
-  "version": "27.6",
+  "version": "27.7",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Diseño unificado: todas las ventanas secundarias (fichas, diálogos, detalles) con el mismo estilo v27",
-  "sha256": "5e05649de6da7fe736e401345e6e6e24396fd56e0342f01fd7e7cfed6498ca4e"
+  "notas": "Cotizador web: itinerario día por día destacado en el paso de PDF",
+  "sha256": "1e70db6aae63b1b111cf65ea8b46841d7775c3f76d3457ccbd0525ccc82e8656"
 }
