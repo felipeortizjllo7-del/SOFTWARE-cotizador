@@ -40,6 +40,12 @@ header .who{font-size:13px;color:#cfe}
 .count{color:var(--grey);font-size:13px;margin-left:auto}
 .wrap{max-width:1100px;margin:0 auto;padding:16px}
 .rcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.vivo{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#0E8A5F;white-space:nowrap}
+.vivo i{width:8px;height:8px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 0 rgba(22,163,74,.6);animation:pulso 2s infinite}
+.vivo.off{color:var(--amber)}.vivo.off i{background:var(--amber);animation:none}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(22,163,74,.55)}70%{box-shadow:0 0 0 8px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+.rcard.cambio{animation:destello 3.5s ease-out}
+@keyframes destello{0%{box-shadow:0 0 0 3px #f59e0b}100%{box-shadow:0 0 0 0 transparent}}
 .rtop{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .num{font-weight:800;color:var(--navy);font-size:16px;min-width:70px}
 .cli{font-weight:700;font-size:15px}
@@ -99,7 +105,8 @@ header .who{font-size:13px;color:#cfe}
    <option value="pend">Pendientes (sin verificar)</option>
    <option value="pag">Pagadas (verif. contabilidad)</option>
   </select>
-  <button class="btn-out" style="border-color:var(--navy);color:var(--navy)" onclick="cargar()">↻ Actualizar</button>
+  <button class="btn-out" style="border-color:var(--navy);color:var(--navy)" onclick="cargar(true)">↻ Actualizar</button>
+  <span class="vivo" id="vivo" title="La lista se actualiza sola cada 30 segundos con los cambios hechos en el sistema"><i></i><span id="vivoTxt">En vivo</span></span>
   <button class="btn-out" style="border-color:#0E8A5F;color:#0E8A5F" onclick="exportarExcel()" title="Descarga en Excel solo lo que esté filtrado ahora">⬇ Exportar Excel</button>
   <span class="count" id="count"></span>
  </div>
@@ -109,7 +116,7 @@ header .who{font-size:13px;color:#cfe}
 <script>
 // Auto-actualizacion de ESTE modulo (reservas): si se publica una version nueva,
 // la pagina se recarga sola (una vez) para que Angela y demas vean lo ultimo.
-const RES_VERSION="R7";
+const RES_VERSION="R8";
 const RES_VER_URL="https://raw.githubusercontent.com/felipeortizjllo7-del/SOFTWARE-cotizador/main/reservas_version.json";
 async function chequearReservasWeb(){try{
   const r=await fetch(RES_VER_URL+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;
@@ -316,7 +323,7 @@ async function guardarRevision(uid){
   if(res&&res.ok){
    const r=DATA.find(x=>String(x.uid)===String(uid));
    if(r){r.revisado_contab=revisado;r.novedades=novedades;r.revisado_contab_por=res.por||(revisado?NOMBRE:"");r.valor_pagado=valor_pagado;r.fecha_pago=fecha_pago;}
-   render();
+   render(); setTimeout(()=>refrescoVivo(),1500);
   }else if(res&&res.error==="sesion"){ alert("Tu sesión expiró. Ingresa de nuevo."); logout(); }
   else { alert("No se pudo guardar."); if(btn){btn.disabled=false;btn.textContent="Guardar";} }
  }catch(e){ alert("Error de conexión."); if(btn){btn.disabled=false;btn.textContent="Guardar";} }
@@ -348,15 +355,56 @@ async function logout(){
  TOKEN=""; sessionStorage.removeItem("inb_res_token"); sessionStorage.removeItem("inb_res_nombre");
  location.reload();
 }
-async function cargar(){
- const cont=document.getElementById("lista"); cont.innerHTML='<div class="mut">Cargando reservas...</div>';
+// ---- (R8) EN VIVO: la lista se refresca sola cada 30 s (y al volver a la pestaña) para que
+// los cambios hechos en el .exe (estados, pagos, soportes, liquidacion) se vean sin recargar.
+// No pisa lo que estes escribiendo: si hay una casilla en edicion, espera al siguiente ciclo.
+const VIVO_MS=30000; let CARGANDO=false, ULT_CARGA=0, FIRMAS={};
+function firmaR(r){try{return JSON.stringify(r);}catch(e){return String(Math.random());}}
+function editando(){
+ const a=document.activeElement, lst=document.getElementById("lista");
+ if(a&&lst&&lst.contains(a)&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return true;
+ // casillas modificadas y aun sin "Guardar"
+ return DATA.some(r=>{const u=String(r.uid);
+  const nov=document.getElementById("nov_"+u), pag=document.getElementById("pag_"+u), fpg=document.getElementById("fpg_"+u), rev=document.getElementById("rev_"+u);
+  if(nov&&nov.value!==String(r.novedades||"")) return true;
+  if(fpg&&fpg.value.trim()!==String(r.fecha_pago||"").trim()) return true;
+  if(rev&&rev.checked!==!!r.revisado_contab) return true;
+  if(pag){const pv=(r.valor_pagado!=null&&r.valor_pagado!=="")?String(r.valor_pagado):"";if(pag.value!==pv&&(parseFloat(pag.value)||0)!==(parseFloat(pv)||0))return true;}
+  return false;});
+}
+function marcaVivo(ok,txt){const v=document.getElementById("vivo"),t=document.getElementById("vivoTxt");if(!v||!t)return;
+ v.classList.toggle("off",!ok);t.textContent=txt;}
+function horaCorta(d){return d.toLocaleTimeString("es-CO",{hour:"2-digit",minute:"2-digit"});}
+async function refrescoVivo(){
+ if(!TOKEN||CARGANDO||document.hidden) return;
+ if(document.getElementById("app").classList.contains("hidden")) return;
+ if(editando()){ marcaVivo(true,"En vivo · en pausa mientras editas"); return; }
+ await cargar(false,true);
+}
+setInterval(refrescoVivo,VIVO_MS);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-ULT_CARGA>8000)refrescoVivo();});
+window.addEventListener("focus",()=>{if(Date.now()-ULT_CARGA>8000)refrescoVivo();});
+async function cargar(manual,silencioso){
+ const cont=document.getElementById("lista");
+ if(!silencioso&&!DATA.length) cont.innerHTML='<div class="mut">Cargando reservas...</div>';
+ if(CARGANDO) return; CARGANDO=true;
+ if(manual) marcaVivo(true,"Actualizando…");
  try{
   const res=await api({tipo:"reservas_ver",token:TOKEN});
   if(!res||!res.ok){
-   if(res&&res.error==="sesion"){ alert("Tu sesión expiró. Ingresa de nuevo."); logout(); return; }
-   cont.innerHTML='<div class="mut">No se pudieron cargar las reservas.</div>'; return;
+   if(res&&res.error==="sesion"){ CARGANDO=false; alert("Tu sesión expiró. Ingresa de nuevo."); logout(); return; }
+   if(!DATA.length) cont.innerHTML='<div class="mut">No se pudieron cargar las reservas.</div>';
+   marcaVivo(false,"Sin conexión · reintentando"); CARGANDO=false; return;
   }
-  DATA=(res.items||[]).filter(r=>r&&r.uid&&!r._accion&&(r.cliente||r.numero));
+  // mientras llegaba la respuesta, ¿empezo a escribir? no se pinta (se reintenta en 30 s)
+  if(silencioso&&editando()){ CARGANDO=false; marcaVivo(true,"En vivo · en pausa mientras editas"); return; }
+  const nuevos=(res.items||[]).filter(r=>r&&r.uid&&!r._accion&&(r.cliente||r.numero));
+  const antes=FIRMAS, primera=!Object.keys(antes).length; FIRMAS={}; const cambiados=new Set();
+  nuevos.forEach(r=>{const f=firmaR(r);FIRMAS[String(r.uid)]=f;if(!primera&&antes[String(r.uid)]!==f)cambiados.add(String(r.uid));});
+  if(silencioso&&!cambiados.size&&nuevos.length===DATA.length){
+   ULT_CARGA=Date.now(); CARGANDO=false; marcaVivo(true,"En vivo · "+horaCorta(new Date())); return;}
+  const abiertos=[...document.querySelectorAll('[id^="det_"]:not(.hidden)')].map(e=>e.id);
+  DATA=nuevos;
   // llenar filtro de asesoras UNIFICADAS (mismo primer nombre = misma persona)
   ASE_CANON={};
   DATA.map(aseNom).filter(Boolean).forEach(nm=>{
@@ -381,7 +429,15 @@ async function cargar(){
   fy.innerHTML='<option value="">Año: todos</option>'+yrs.map(y=>`<option value="${y}">${y}</option>`).join("");
   fy.value=cury;
   render();
- }catch(e){ cont.innerHTML='<div class="mut">No se pudo conectar en este momento.<br><button class="btn btn-navy" style="width:auto;margin-top:12px;padding:10px 22px" onclick="cargar()">↻ Reintentar</button></div>'; }
+  abiertos.forEach(id=>{const e=document.getElementById(id);if(e)e.classList.remove("hidden");});
+  cambiados.forEach(u=>{const c=document.querySelector('[data-uid="'+CSS.escape(u)+'"]');if(c){c.classList.remove("cambio");void c.offsetWidth;c.classList.add("cambio");}});
+  ULT_CARGA=Date.now();
+  marcaVivo(true,"En vivo · "+horaCorta(new Date())+(cambiados.size?(" · "+cambiados.size+(cambiados.size===1?" cambio":" cambios")):""));
+ }catch(e){
+  if(!DATA.length) cont.innerHTML='<div class="mut">No se pudo conectar en este momento.<br><button class="btn btn-navy" style="width:auto;margin-top:12px;padding:10px 22px" onclick="cargar(true)">↻ Reintentar</button></div>';
+  marcaVivo(false,"Sin conexión · reintentando");
+ }
+ CARGANDO=false;
 }
 function numOf(r){return parseInt(String(r.numero||"0").replace(/\D/g,""))||0;}
 // distintas formas de escribir el monto para poder buscar por "valor vendido / monto de cierre"
@@ -443,7 +499,7 @@ function render(){
   const opts=["Confirmada","Confirmada con pago","Aplazada","Anulada"].map(o=>`<option${o===est?" selected":""}>${o}</option>`).join("");
   const agc=agenciaDe(r); const persona=personaDe(r);
   const agcMeta=agc?esc(agc):'<span style="color:var(--amber);font-weight:700">sin identificar — revisar correo/cliente</span>';
-  return `<div class="rcard" style="background:${bg};border-left:6px solid ${col}">
+  return `<div class="rcard" data-uid="${esc(r.uid)}" style="background:${bg};border-left:6px solid ${col}">
    <div class="rtop">
     <span class="num">N. ${esc(r.numero||"")}</span>
     <span class="cli" style="${agc?'':'color:var(--amber)'}">${agc?esc(agc):'⚠ Agencia sin identificar'}</span>

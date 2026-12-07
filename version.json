@@ -1,6 +1,6 @@
 {
-  "version": "27.8",
+  "version": "27.9",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Itinerario: los traslados (punto a punto, Chía, restaurantes) ahora aparecen y se arrastran; casilla de destino en punto a punto",
-  "sha256": "362055c5722c3be08934bff2bc7a8f5355915b6555aadbb65789c4cc270290fa"
+  "notas": "Hoteles en USD (Dorado Bocagrande, Cartagena Plaza) con precio; reservas web en vivo",
+  "sha256": "a76be945a2229175c37ba8deffb9df523d29017018211e523755cbed56ca57e9"
 }
