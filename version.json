@@ -1,6 +1,6 @@
 {
-  "version": "27.4",
+  "version": "27.5",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Boton Itinerario dia por dia resaltado en la barra de abajo. PDF de cotizacion: reintenta con Edge y Chrome y ya no cambia al formato anterior sin avisar (el .exe y el HTML preguntan). Registro de fallos en pdf_errores.log.",
-  "sha256": "26de3354015352cd561c51e559364fcd3535da52c2d3aae66135a47c22d372f5"
+  "notas": "Seguimiento automatico: un solo correo por cliente (antes uno por cada cotizacion), con el PDF de lo cotizado adjunto y un resumen en el texto; no repite si se le escribio hace menos de 10 dias; las marcas se comparten entre equipos. El boton manual de seguimiento tambien adjunta el PDF.",
+  "sha256": "ae5008cc3f74360a7caaf022b8fe35b73302a1adea7db30328a0a7ae92c8893d"
 }
