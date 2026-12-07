@@ -1,6 +1,6 @@
 {
-  "version": "27.7",
+  "version": "27.8",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Cotizador web: itinerario día por día destacado en el paso de PDF",
-  "sha256": "1e70db6aae63b1b111cf65ea8b46841d7775c3f76d3457ccbd0525ccc82e8656"
+  "notas": "Itinerario: los traslados (punto a punto, Chía, restaurantes) ahora aparecen y se arrastran; casilla de destino en punto a punto",
+  "sha256": "362055c5722c3be08934bff2bc7a8f5355915b6555aadbb65789c4cc270290fa"
 }
