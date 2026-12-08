@@ -1,6 +1,6 @@
 {
-  "version": "27.9",
+  "version": "27.10",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Hoteles en USD (Dorado Bocagrande, Cartagena Plaza) con precio; reservas web en vivo",
-  "sha256": "a76be945a2229175c37ba8deffb9df523d29017018211e523755cbed56ca57e9"
+  "notas": "CRM: importar base de agencias desde Excel (cuentas, contactos y actividad programada) y completar Clientes. Cotizador HTML: vuelos por pasajero (precio x pasajeros).",
+  "sha256": "c91b58abfa3a503dcff7b0c5ff50646bbe384a6b2a591b767300fbeef69bcd08"
 }
