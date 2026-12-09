@@ -1,6 +1,6 @@
 {
-  "version": "27.14",
+  "version": "27.15",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Cotizador nuevo en 4 pestañas (Hotel, Transportes, Actividades, Itinerario día por día) con Resumen a la derecha y vista previa del PDF; traslados de ida y regreso en una sola línea; MICE en 3 pasos; Clientes renovado (lista con calidad de la base, ficha por pestañas, buscador y nuevo cliente).",
-  "sha256": "7b60b1dd5da3c625a10cad15c37527f4e496c71698a9e3a46366b421f4af9a61"
+  "notas": "Generar PDF y enviar ahora sale desde el correo de la asesora asignada al seguimiento (firma ella, con copia a ella y al cotizador); el total de cada opción en el Resumen ya no se corta.",
+  "sha256": "5c811606de16c13740f8b9c2e3418503fd8f3fdcc296b706305d6080c2a251c2"
 }
