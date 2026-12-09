@@ -1,6 +1,6 @@
 {
-  "version": "27.13",
+  "version": "27.14",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Inicio: ventas y conversion del MES (igual que el Historial); ventas cerradas separadas en desde cotizacion / directas.",
-  "sha256": "739419a9ee09ec63e4d229b62fb30921e28af1f37d398341645af7d06d08a5fd"
+  "notas": "Cotizador nuevo en 4 pestañas (Hotel, Transportes, Actividades, Itinerario día por día) con Resumen a la derecha y vista previa del PDF; traslados de ida y regreso en una sola línea; MICE en 3 pasos; Clientes renovado (lista con calidad de la base, ficha por pestañas, buscador y nuevo cliente).",
+  "sha256": "7b60b1dd5da3c625a10cad15c37527f4e496c71698a9e3a46366b421f4af9a61"
 }
