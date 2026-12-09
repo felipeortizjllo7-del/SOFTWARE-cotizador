@@ -1,6 +1,6 @@
 {
-  "version": "27.12",
+  "version": "27.13",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Historial de cotizaciones: indicadores de gestion por mes (con selector de mes) y acumulado del año; las cotizaciones vencidas que se borran siguen contando.",
-  "sha256": "dfa12aa6dec0d6c336780d644db582f6dd41e4f6b003a61f4d5d2d93d12b169c"
+  "notas": "Inicio: ventas y conversion del MES (igual que el Historial); ventas cerradas separadas en desde cotizacion / directas.",
+  "sha256": "739419a9ee09ec63e4d229b62fb30921e28af1f37d398341645af7d06d08a5fd"
 }
