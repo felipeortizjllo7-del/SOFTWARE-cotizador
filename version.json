@@ -1,6 +1,6 @@
 {
-  "version": "27.15",
+  "version": "27.16",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Generar PDF y enviar ahora sale desde el correo de la asesora asignada al seguimiento (firma ella, con copia a ella y al cotizador); el total de cada opción en el Resumen ya no se corta.",
-  "sha256": "5c811606de16c13740f8b9c2e3418503fd8f3fdcc296b706305d6080c2a251c2"
+  "notas": "Botón 'Informe lista de espera' en Conciertos (Excel con resumen por concierto y contactos); el conteo de interesados ya no duplica ni cuenta pruebas.",
+  "sha256": "e3dec320cff8b3a6415f0bba60344679a91fb2003850c3ce6a22985349ef9b12"
 }
