@@ -1,6 +1,6 @@
 {
-  "version": "27.11",
+  "version": "27.12",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "CRM: el importador de la base pregunta que hoja subir y reconoce la agencia por el correo del contacto (no duplica).",
-  "sha256": "5889f98ce0e765e2c5045cabd72e50dca76f95a67724b53a02f3123dc422a5df"
+  "notas": "Historial de cotizaciones: indicadores de gestion por mes (con selector de mes) y acumulado del año; las cotizaciones vencidas que se borran siguen contando.",
+  "sha256": "dfa12aa6dec0d6c336780d644db582f6dd41e4f6b003a61f4d5d2d93d12b169c"
 }
