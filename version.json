@@ -1,6 +1,6 @@
 {
-  "version": "27.16",
+  "version": "27.17",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Botón 'Informe lista de espera' en Conciertos (Excel con resumen por concierto y contactos); el conteo de interesados ya no duplica ni cuenta pruebas.",
-  "sha256": "e3dec320cff8b3a6415f0bba60344679a91fb2003850c3ce6a22985349ef9b12"
+  "notas": "MICE: tarifas 2027 por fecha del evento (TRM-200) y habitaciones precargadas; asesora de seguimiento, envio desde su correo con copia y seguimiento automatico a los 3 dias",
+  "sha256": "b01a5b214000f6b473bd39de946945df2e7fb0114a11152bfd6e056801b32521"
 }
