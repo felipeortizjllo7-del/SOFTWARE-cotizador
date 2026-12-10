@@ -1,6 +1,6 @@
 {
-  "version": "27.17",
+  "version": "27.18",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "MICE: tarifas 2027 por fecha del evento (TRM-200) y habitaciones precargadas; asesora de seguimiento, envio desde su correo con copia y seguimiento automatico a los 3 dias",
-  "sha256": "b01a5b214000f6b473bd39de946945df2e7fb0114a11152bfd6e056801b32521"
+  "notas": "MICE: la tarjeta de cada propuesta muestra la asesora de seguimiento; las abiertas sin asesora reciben una",
+  "sha256": "605654ad17936cf7411e76ecd09028f7d931b57e720861fc85916172026ead48"
 }
