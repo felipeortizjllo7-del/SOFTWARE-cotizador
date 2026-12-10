@@ -1,6 +1,6 @@
 {
-  "version": "27.18",
+  "version": "27.19",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "MICE: la tarjeta de cada propuesta muestra la asesora de seguimiento; las abiertas sin asesora reciben una",
-  "sha256": "605654ad17936cf7411e76ecd09028f7d931b57e720861fc85916172026ead48"
+  "notas": "CRM: Felipe y Carlos ven las mismas gestiones (sincroniza cada 2 min, reintenta subidas fallidas y recupera gestiones pisadas)",
+  "sha256": "bb509bfb20b0fba54ac615e41fc50b3fc833ebb0b4cd6759635ae0a0f6787be0"
 }
