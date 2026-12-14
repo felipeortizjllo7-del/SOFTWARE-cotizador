@@ -1,6 +1,6 @@
 {
-  "version": "27.20",
+  "version": "27.22",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Cotizador: Cali 2027 y demas destinos con tarifa unica ya cargan hoteles en temporada alta (temporadas segun el tarifario del ano del viaje)",
-  "sha256": "76720f784a3cc23b417e585a69291c2c87f25cbf8b4eddec011cfac36fa99a73"
+  "notas": "Vuelos con Duffel: buscador de vuelos (tambien multidestino) en el cotizador del .exe (pestana Vuelos) y en la web (paso 4); en Reservas se emiten los tiquetes SOLO con el pago completo. Incluye 27.21: en Cali temporada alta se ofrecen todos los hoteles con su tarifa unica.",
+  "sha256": "2652da4b8be51466cfd384ed9659e651e9409886dcf78d2d957375f83aeeb195"
 }
