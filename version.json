@@ -1,6 +1,6 @@
 {
-  "version": "27.22",
+  "version": "27.23",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Vuelos con Duffel: buscador de vuelos (tambien multidestino) en el cotizador del .exe (pestana Vuelos) y en la web (paso 4); en Reservas se emiten los tiquetes SOLO con el pago completo. Incluye 27.21: en Cali temporada alta se ofrecen todos los hoteles con su tarifa unica.",
-  "sha256": "2652da4b8be51466cfd384ed9659e651e9409886dcf78d2d957375f83aeeb195"
+  "notas": "Vuelos: al activarlos se elige entre buscar con el sistema (Duffel, ya conectado en modo prueba) o escribir los vuelos que el cliente ya tiene (salen en el PDF como Vuelos del cliente, no se cobran y llenan la Orden de Servicio).",
+  "sha256": "8e90a6ea051bd2489c9883dbff60aed99dbfa8ebbe037cc5639153b0f337aceb"
 }
