@@ -1,6 +1,6 @@
 {
-  "version": "27.23",
+  "version": "27.24",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Vuelos: al activarlos se elige entre buscar con el sistema (Duffel, ya conectado en modo prueba) o escribir los vuelos que el cliente ya tiene (salen en el PDF como Vuelos del cliente, no se cobran y llenan la Orden de Servicio).",
-  "sha256": "8e90a6ea051bd2489c9883dbff60aed99dbfa8ebbe037cc5639153b0f337aceb"
+  "notas": "Disponibilidad de hoteles: al elegir un hotel (o con el boton Ver disponibilidad) el cotizador .exe y web muestra si hay habitaciones a la venta para las fechas del destino segun Google Hotels: Disponible / Sin disponibilidad / Consultar con el hotel. Solo disponibilidad, nunca precios; las tarifas siguen siendo las negociadas.",
+  "sha256": "775aa7fbb92d7d14548cd0baac2cf1cbe63638f0279318114d41f793483628c2"
 }
