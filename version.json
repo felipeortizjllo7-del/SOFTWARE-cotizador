@@ -1,6 +1,6 @@
 {
-  "version": "27.19",
+  "version": "27.20",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "CRM: Felipe y Carlos ven las mismas gestiones (sincroniza cada 2 min, reintenta subidas fallidas y recupera gestiones pisadas)",
-  "sha256": "bb509bfb20b0fba54ac615e41fc50b3fc833ebb0b4cd6759635ae0a0f6787be0"
+  "notas": "Cotizador: Cali 2027 y demas destinos con tarifa unica ya cargan hoteles en temporada alta (temporadas segun el tarifario del ano del viaje)",
+  "sha256": "76720f784a3cc23b417e585a69291c2c87f25cbf8b4eddec011cfac36fa99a73"
 }
