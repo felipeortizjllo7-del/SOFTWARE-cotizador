@@ -1,6 +1,6 @@
 {
-  "version": "27.26",
+  "version": "27.27",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Numero de cotizacion unico (web y todos los equipos); boton Reserva directa en la web que crea la orden de servicio con asesora al azar; vuelos +USD 20 de ganancia INNOBA por pasajero y clausula de vigencia de la tarifa aerea en el PDF; corrige vuelos/contacto en blanco en solicitudes web.",
-  "sha256": "ff8766724bd87cce9c97914ce4ef5bb5343d91d42b638f656552945820492f36"
+  "notas": "Liquidacion igual en todos los equipos: las ordenes borradas en otro equipo pasan a la papelera (ya no quedan ordenes fantasma) y la TRM de los meses cerrados es una sola, compartida (promedio oficial del mes).",
+  "sha256": "b5a79f539123243c99b5279bab1e21a25a63b6ee24ec99a0f1a80f6a15b7650e"
 }
