@@ -1,6 +1,6 @@
 {
-  "version": "27.24",
+  "version": "27.26",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Disponibilidad de hoteles: al elegir un hotel (o con el boton Ver disponibilidad) el cotizador .exe y web muestra si hay habitaciones a la venta para las fechas del destino segun Google Hotels: Disponible / Sin disponibilidad / Consultar con el hotel. Solo disponibilidad, nunca precios; las tarifas siguen siendo las negociadas.",
-  "sha256": "775aa7fbb92d7d14548cd0baac2cf1cbe63638f0279318114d41f793483628c2"
+  "notas": "Numero de cotizacion unico (web y todos los equipos); boton Reserva directa en la web que crea la orden de servicio con asesora al azar; vuelos +USD 20 de ganancia INNOBA por pasajero y clausula de vigencia de la tarifa aerea en el PDF; corrige vuelos/contacto en blanco en solicitudes web.",
+  "sha256": "ff8766724bd87cce9c97914ce4ef5bb5343d91d42b638f656552945820492f36"
 }
