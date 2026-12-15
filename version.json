@@ -1,6 +1,6 @@
 {
-  "version": "27.27",
+  "version": "27.28",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Liquidacion igual en todos los equipos: las ordenes borradas en otro equipo pasan a la papelera (ya no quedan ordenes fantasma) y la TRM de los meses cerrados es una sola, compartida (promedio oficial del mes).",
-  "sha256": "b5a79f539123243c99b5279bab1e21a25a63b6ee24ec99a0f1a80f6a15b7650e"
+  "notas": "Allegro Tours bonifica al 0,5% desde noviembre 2026 (excepto traslados de Yina Saavedra). El tipo de orden se calcula igual en todos los equipos (por gastos cargados).",
+  "sha256": "5b211924fd86b98fd85a8b67498e6c185633264b44c1916d42b46e2a0f26b872"
 }
