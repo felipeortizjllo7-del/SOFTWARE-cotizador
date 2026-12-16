@@ -1,6 +1,6 @@
 {
-  "version": "27.28",
+  "version": "27.29",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Allegro Tours bonifica al 0,5% desde noviembre 2026 (excepto traslados de Yina Saavedra). El tipo de orden se calcula igual en todos los equipos (por gastos cargados).",
-  "sha256": "5b211924fd86b98fd85a8b67498e6c185633264b44c1916d42b46e2a0f26b872"
+  "notas": "Cotizador web: descargar cotizaciones en PDF o Word; politica de tiquetes aereos en las cotizaciones; correccion del texto de la clausula de vuelos.",
+  "sha256": "32e44cd71d9c73fd02e74a3fe1d6da431cc995aa282657b7ade65b5d68bc3d99"
 }
