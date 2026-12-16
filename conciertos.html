@@ -662,7 +662,7 @@ window.addEventListener("hashchange",route);
 route();
 /* auto-actualizacion: si se publico una version nueva, recarga sola (al abrir, cada 2 min y al
    volver a la pestana). No recarga en medio de una reserva para no borrar lo que el cliente lleno. */
-const CBUILD="1797384640";
+const CBUILD="1797384938";
 async function _chkBuild(){try{
  if(S||W)return;
  const r=await fetch("conciertos_version.json?t="+Date.now(),{cache:"no-store"});
