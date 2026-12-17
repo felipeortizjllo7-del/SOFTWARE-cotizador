@@ -1,6 +1,6 @@
 {
-  "version": "27.29",
+  "version": "27.30",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Cotizador web: descargar cotizaciones en PDF o Word; politica de tiquetes aereos en las cotizaciones; correccion del texto de la clausula de vuelos.",
-  "sha256": "32e44cd71d9c73fd02e74a3fe1d6da431cc995aa282657b7ade65b5d68bc3d99"
+  "notas": "Vuelos con proveedor en desarrollo (aviso y bloqueo hasta nueva version, se habilita antes del 31-dic-2026). Voucher/Orden de servicio completo en todos los equipos: la reserva trae de la nube actividades, itinerario, hoteles por destino y pasajeros.",
+  "sha256": "00f8b16f6659bd4a57cbcab02a0e2f454d33978e8f42156c806e634d8d6fde37"
 }
