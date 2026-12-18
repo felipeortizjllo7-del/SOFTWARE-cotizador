@@ -1,6 +1,6 @@
 {
-  "version": "27.30",
+  "version": "27.31",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Vuelos con proveedor en desarrollo (aviso y bloqueo hasta nueva version, se habilita antes del 31-dic-2026). Voucher/Orden de servicio completo en todos los equipos: la reserva trae de la nube actividades, itinerario, hoteles por destino y pasajeros.",
-  "sha256": "00f8b16f6659bd4a57cbcab02a0e2f454d33978e8f42156c806e634d8d6fde37"
+  "notas": "Actualizacion obligatoria: desde esta version, las actualizaciones marcadas como obligatorias se instalan solas (sin opcion de decir No) para que todos los equipos trabajen con la misma version.",
+  "sha256": "dbf22f37d384a63a196310be40e4fb6c8f6d6b1432f377bafa5efdeb7cac2ed4"
 }
