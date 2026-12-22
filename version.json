@@ -1,7 +1,7 @@
 {
-  "version": "27.32",
+  "version": "27.33",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Almuerzos a precio fijo: Medellin Almuerzo en city tour USD 20; Bogota Almuerzo en city tour y Almuerzo en Zipaquira USD 25; Coctel con picada pequena en Andres (Chia o DC) USD 20. En el HTML los precios de opcionales dentro de los descriptivos suben con la comision de la agencia.",
-  "sha256": "941e57ac7b3e71425ddd1c26642ca0d37c9a71942d0c4b387aaafb821343d6bc",
-  "minima": "27.32"
+  "notas": "Tarifas 2027 actualizadas (TRM - 150), nuevos tours y descriptivos, IVA 5% paquete turistico desde 2027 (solo con hotel; conciertos solo sobre el alojamiento), reservas web sin duplicados y siempre con asesora.",
+  "sha256": "54bd8d9af3786923cb31c974e0a06ecc4399c5f479392858650a1bd912980c3b",
+  "minima": "27.33"
 }
