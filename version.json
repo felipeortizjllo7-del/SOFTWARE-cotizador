@@ -1,7 +1,7 @@
 {
-  "version": "27.33",
+  "version": "27.34",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Tarifas 2027 actualizadas (TRM - 150), nuevos tours y descriptivos, IVA 5% paquete turistico desde 2027 (solo con hotel; conciertos solo sobre el alojamiento), reservas web sin duplicados y siempre con asesora.",
-  "sha256": "54bd8d9af3786923cb31c974e0a06ecc4399c5f479392858650a1bd912980c3b",
-  "minima": "27.33"
+  "notas": "Nuevo boton Descargar PDF / Word (sin enviar): cotizacion en resumen o desglosada, en PDF o Word, sin enviar correo al cliente.",
+  "sha256": "6129cfc2358fc49eb29e0f060b96ce50b620c25b53147e7693a8f3ae744164e0",
+  "minima": "27.34"
 }
