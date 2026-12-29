@@ -157,6 +157,7 @@ svg.i{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .seg{display:inline-flex;background:#EEF1F6;border-radius:10px;padding:4px;gap:2px}
 .seg button{border:none;background:transparent;padding:8px 16px;border-radius:8px;font-weight:700;color:var(--mut);cursor:pointer;font-size:13.5px}
 .seg button.on{background:#fff;color:var(--ink2);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.seg button.off{opacity:.4;cursor:not-allowed}
 .stpr{display:inline-flex;align-items:center;border:1px solid #CFD6E2;border-radius:10px;overflow:hidden;background:#fff}
 .stpr button{border:none;background:#F4F6FA;width:40px;height:40px;font-size:18px;cursor:pointer;color:var(--ink2)}
 .stpr button:hover{background:#E8ECF3}
@@ -406,7 +407,7 @@ function showList(){document.body.className="";navLinks(false);setWA("Hola INNOB
   </div>
  </div></section>
  <main class="in"><div class="chips" id="chips"></div><div id="lista"></div>
- <div class="ft"><span>Cupos y localidades sujetos a disponibilidad al momento de la reserva. Precios en USD por persona.</span><span>La reserva se confirma con el pago del 70%. · v27.34</span></div></main>`;
+ <div class="ft"><span>Cupos y localidades sujetos a disponibilidad al momento de la reserva. Precios en USD por persona.</span><span>La reserva se confirma con el pago del 70%. · v27.35</span></div></main>`;
  pintar();}
 function setCiudad(x){F.ciudad=x;const s=$("fc");if(s)s.value=x;pintar();}
 function setMes(m){F.mes=(F.mes===m?"":m);const s=$("fm");if(s)s.value=F.mes;pintar();}
@@ -507,15 +508,16 @@ function p2(){const c=S.c;const l=curLoc();const hs=(l&&l.hoteles)||[];
    <div class="pv">${o.v?`<small>por persona</small><b>${usd(o.v,1)}</b>${ivaPP(c,l,o.v)?`<small class="ivx">+ IVA 5% aloj. ${usd(ivaPP(c,l,o.v),1)}</small>`:""}`:`<small>No disponible en ${ACN[S.acom].toLowerCase()}</small>`}</div></div>`;}).join("")
   :`<div class="fi"><label class="lbl">Hotel (opcional)</label><input value="${esc(S.hotelTxt)}" placeholder="Hotel de preferencia" oninput="S.hotelTxt=this.value;resumen()"></div><p class="d" style="margin-top:8px">Una asesora te enviará las opciones de hotel disponibles.</p>`;
  const ts=c.tours||[];
- return `<div class="pn"><h2>Acomodación y personas</h2><div class="d">Las entradas se venden de 2 en 2.</div>
-  <div class="row2"><div><span class="lbl">Acomodación</span><div class="seg">${["sen","dob","tri"].map(a=>`<button class="${S.acom===a?"on":""}" onclick="setAcom('${a}')">${ACN[a]}</button>`).join("")}</div></div>
-  <div><span class="lbl">Personas</span><div class="stpr"><button onclick="setPer(-2)" aria-label="Menos">−</button><span>${S.per}</span><button onclick="setPer(2)" aria-label="Más">+</button></div></div></div>
+ return `<div class="pn"><h2>Acomodación y personas</h2><div class="d">${S.per===1?"Viajas solo: el precio es en habitación sencilla.":"Puedes reservar desde 1 persona. Si viajas solo, la habitación es sencilla."}</div>
+  <div class="row2"><div><span class="lbl">Acomodación</span><div class="seg">${["sen","dob","tri"].map(a=>`<button class="${S.acom===a?"on":""}${S.per===1&&a!=="sen"?" off":""}" onclick="setAcom('${a}')">${ACN[a]}</button>`).join("")}</div></div>
+  <div><span class="lbl">Personas</span><div class="stpr"><button onclick="setPer(-1)" aria-label="Menos">−</button><span>${S.per}</span><button onclick="setPer(1)" aria-label="Más">+</button></div></div></div>
   <div class="inc"><span>${ic("bed")}Hotel con desayuno</span><span>${ic("bus")}Traslados aeropuerto y evento</span><span>${ic("ticket")}Entrada a tu localidad</span><span>${ic("shield")}Asistencia médica</span>${c.noches?`<span>${ic("cal")}${esc(c.noches)} noches</span>`:""}</div></div>
  <div class="pn"><h2>Elige tu hotel</h2><div class="d">${hs.length?`Precio por persona en ${ACN[S.acom].toLowerCase()} para la localidad ${esc(tc(l.nombre))}. Ordenado de menor a mayor.`:"Este paquete se cotiza con la asesora."}</div>${hot}</div>
  ${ts.length?`<div class="pn"><h2>Agrega tours (opcional)</h2><div class="d">Precio por persona.</div><div class="tours">${ts.map((t,k)=>`<div class="tr ${S.tours.has(k)?"on":""}" onclick="togTour(${k})"><span class="cbx">${ic("check")}</span><div class="t"><b>${esc(t.n)}</b>${(t.m||t.dur)?`<span>${esc([t.m,t.dur].filter(Boolean).join(" · "))}</span>`:""}</div><span class="v">+ ${usd(t.v,1)}</span></div>`).join("")}</div></div>`:""}
  ${nav("Localidad","Siguiente: tus datos")}`;}
-function setAcom(a){S.acom=a;renderRes();}
-function setPer(d){S.per=Math.max(2,Math.min(40,S.per+d));renderRes();}
+function setAcom(a){if(S.per===1&&a!=="sen"){toast("Para 1 persona la habitación es sencilla.");return;}S.acom=a;renderRes();}
+function setPer(d){S.per=Math.max(1,Math.min(40,S.per+d));if(S.per===1&&S.acom!=="sen")S.acom="sen";renderRes();}
+function nPer(n){return n+(n===1?" persona":" personas");}
 function selHot(k){S.hotel=k;renderRes();}
 function togTour(k){if(S.tours.has(k))S.tours.delete(k);else S.tours.add(k);renderRes();}
 // Paso 3: datos
@@ -572,7 +574,7 @@ function resumen(){const c=S.c;const {l,h,pp,ts,tpp,ipp,iva,base,total}=calc();
  r+=`<div class="nt">${ic("shield")}<span><b>No pagas nada ahora.</b> Una asesora confirma los cupos y te escribe para coordinar el anticipo. El cobro se hace en pesos colombianos.</span></div>`;
  $("aside").innerHTML=r;
  const lbl=$("aside").querySelector(".ctr");if(lbl)lbl.onclick=e=>{if(e.target.tagName==="A")return;e.preventDefault();S.contr=!S.contr;resumen();};
- $("mbar").innerHTML=`<div class="l"><small>Total estimado · ${S.per} personas</small><b>${total?usd(total,1):"—"}</b><small>Sin cobro ahora</small></div>`
+ $("mbar").innerHTML=`<div class="l"><small>Total estimado · ${nPer(S.per)}</small><b>${total?usd(total,1):"—"}</b><small>Sin cobro ahora</small></div>`
   +(S.paso<4?`<button class="bt p" onclick="sig()">${ic("right")}Continuar</button>`:`<button class="bt p" onclick="enviar()" ${S.enviando?"disabled":""}>${ic("send")}Enviar</button>`);}
 function marcarVacios(){let n=0;document.querySelectorAll("#main [data-req]").forEach(e=>{if(!e.value.trim()){e.classList.add("bad");n++;}});return n;}
 function valida(p){const {l,h,pp}=calc();
@@ -599,7 +601,7 @@ async function enviar(){if(S.enviando)return;
   fecha:(new Date()).toLocaleDateString("es-CO")};
  S.enviando=true;resumen();
  try{await fetch(WHP,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(sol)});}catch(e){}
- OK={tipo:"res",c,linea:[tit(c),sol.localidad?tc(sol.localidad):"",tc(sol.hotel),S.per+" personas"].filter(Boolean).join(" · ")+".",total:(pp+tpp)*S.per+iva,nombre:S.nombre.trim()};
+ OK={tipo:"res",c,linea:[tit(c),sol.localidad?tc(sol.localidad):"",tc(sol.hotel),nPer(S.per)].filter(Boolean).join(" · ")+".",total:(pp+tpp)*S.per+iva,nombre:S.nombre.trim()};
  S=null;setTimeout(()=>go("ok"),500);}
 
 /* =================== LISTA DE ESPERA / PROXIMAMENTE =================== */
@@ -674,7 +676,7 @@ window.addEventListener("hashchange",route);
 route();
 /* auto-actualizacion: si se publico una version nueva, recarga sola (al abrir, cada 2 min y al
    volver a la pestana). No recarga en medio de una reserva para no borrar lo que el cliente lleno. */
-const CBUILD="1797969026";
+const CBUILD="1798553297";
 async function _chkBuild(){try{
  if(S||W)return;
  const r=await fetch("conciertos_version.json?t="+Date.now(),{cache:"no-store"});
