@@ -1,7 +1,7 @@
 {
-  "version": "27.35",
+  "version": "27.36",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Reservas: nuevo campo 'Vendió' (Felipe, Carlos, cotizador web, página de conciertos o asesora) al enviar a reserva y en cada reserva; filtro y reporte 'Ventas por vendedor' con Excel.",
-  "sha256": "df1187c230d56d1094bf9b006d5f4bb6ceb87901d5c04e0be45f86cfd35ca942",
-  "minima": "27.35"
+  "notas": "Conexiones más seguras y estables: el programa trae su propia lista de certificados (arregla 'TRM hoy' que fallaba en Cotización Express y protege la sincronización con la nube y las actualizaciones). El botón TRM hoy ya no congela la ventana.",
+  "sha256": "f6cb5d4ec452838f903692cd0904b8ab24cffb1dd6145c72100da0008548eaa9",
+  "minima": "27.36"
 }
