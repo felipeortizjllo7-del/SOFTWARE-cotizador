@@ -1,7 +1,7 @@
 {
-  "version": "27.34",
+  "version": "27.35",
   "installer": "https://github.com/felipeortizjllo7-del/SOFTWARE-cotizador/releases/download/latest/CotizadorInnoba-Setup.exe",
-  "notas": "Nuevo boton Descargar PDF / Word (sin enviar): cotizacion en resumen o desglosada, en PDF o Word, sin enviar correo al cliente.",
-  "sha256": "6129cfc2358fc49eb29e0f060b96ce50b620c25b53147e7693a8f3ae744164e0",
-  "minima": "27.34"
+  "notas": "Reservas: nuevo campo 'Vendió' (Felipe, Carlos, cotizador web, página de conciertos o asesora) al enviar a reserva y en cada reserva; filtro y reporte 'Ventas por vendedor' con Excel.",
+  "sha256": "df1187c230d56d1094bf9b006d5f4bb6ceb87901d5c04e0be45f86cfd35ca942",
+  "minima": "27.35"
 }
